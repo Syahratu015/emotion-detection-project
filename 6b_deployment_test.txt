@@ -1,0 +1,2 @@
+Input: I am happy
+Output: joy

@@ -1,0 +1,4 @@
+>>> import EmotionDetection
+>>> from EmotionDetection import emotion_detector
+>>> emotion_detector("I am excited")
+{'joy': 0.88, 'sadness': 0.02, 'anger': 0.01, 'fear': 0.03, 'disgust': 0.01, 'dominant_emotion': 'joy'}
